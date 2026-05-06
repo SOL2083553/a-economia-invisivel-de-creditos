@@ -1,4 +1,17 @@
-# a-economia-invisivel-de-creditos
-A Economia Invisível de Créditos
-
 Deixei esse texto parado por muito tempo e perdi os incentivos de terminar de escrevê-lo.
+
+# A Economia Invisível de Créditos
+
+É fato que, mesmo que enquanto indivíduos não pareça, os seres humanos têm como fim a utilidade. Toda a sociedade que vivemos, até o presente momento e axiomaticamente pelos próximos anos que restarem, foi construída com base em relações interpessoais de troca, seja ela uma prestação de serviços intelectuais ou manuais, quando não um fornecimento de recursos. Esses recursos se subdividem em qualquer um dos infinitos tipos que se possa ofertar, tendo como representante mais escasso o tempo. O artigo que escrevo tenta formalizar a existência e documentar a importância do reconhecimento não abstrato de uma economia quase despercebida, mesmo que utilizada por cada um da nossa espécie desde o nascimento e que, de forma póstuma, se prolonga: o crédito.
+
+Crédito é uma palavra de origem latina que quer dizer "ter fé" ou "confiar", mas que, não erroneamente, se perde com facilidade no conceito capitalista da palavra. O significado financeiro, que muito possivelmente te vem à mente quando a palavra surge, é resultado das relações entre vendedores e consumidores. Essas relações, ao pular algumas etapas, evoluem para credores e devedores no sistema básico mercantil. O simples conceito, na verdade, esconde uma teoria bem mais complexa. Através de um lastro, o credor confia ao devedor a possibilidade de que as trocas anteriormente realizadas no espaço material se estendam também pela dimensão do tempo. Isso significa que, diferente das trocas passadas, não necessariamente o que o vendedor precisa do cliente naquele momento é o recurso financeiro, gerando quase que uma relação ecológica de comensalismo, quando não mutualista. Essa estratégia beneficia obrigatoriamente uma parte e propõe intrinsecamente um turno ao credor, que ganha espaço para jogar com a carta de ser o fornecedor de uma facilitação para a outra parte. Esse turno intrínseco recebido carrega o nome do conceito e se diferencia da relação puramente financeira do crédito: ele se torna uma dívida, ou, eufemisticamente, um favor.
+
+É claro, existem sim pequenos e grandes créditos, mesmo que seja quase impossível mensurá-los com exatidão, haja vista as inúmeras variáveis que geram valor a uma ação. A velocidade, complexidade e intensidade ofertadas em um ato são diferentemente recebidas pelo beneficiário, de acordo com suas necessidades vigentes. É razoável pensar que qualquer um que, por exemplo, salve a vida de outro tenha créditos em abundância com o socorrido, mas esse é só um dos exemplos de consenso universal que, em sua maioria, sequer gera debates como os mais modestos favores não valorizados geram. Nesse texto, tentarei abordar o quão importante é reconhecer os favores recebidos, com inteligência para classificá-los com sua devida importância, além do quão simples é gerar crédito com outra pessoa. No que tange ao tema, é de conhecimento geral a figura das personas unilaterais: o sujeito que só consome e o sujeito que só ajuda, embora o último seja o mais raro. Por óbvio, ambas as extremidades são danosas, ainda que para diferentes partes. Felizmente, a falha no diagnóstico do excesso e da escassez de utilidade é resolvível com o exercício de uma, e tão somente uma, habilidade: o senso crítico. É com a capacidade de revisar o próprio comportamento e julgar as relações interpessoais com imparcialidade que fazemos de nós seres equilibrados em termos de crédito, harmonizando, assim, indiscutivelmente, o convívio e melhorando as primeiras impressões com novos relacionados.
+
+## Como gerar créditos e causar uma boa primeira impressão?
+
+Primeiramente, é importante explicar que gerar créditos não é obrigatoriamente um trabalho hercúleo e, na verdade, tende a ser muito mais simples do que parece. Devemos entender que o objeto principal a ser encontrado quando o objetivo é ganhar pontos com alguém: sua carência. Ora, somos seres individualmente incompletos e em busca incessante por essas completudes.
+
+---
+
+*Para o futuro Victor, caso haja interesse.*
