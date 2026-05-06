@@ -10,7 +10,7 @@ Crédito é uma palavra de origem latina que quer dizer "ter fé" ou "confiar", 
 
 ## Como gerar créditos e causar uma boa primeira impressão?
 
-Primeiramente, é importante explicar que gerar créditos não é obrigatoriamente um trabalho hercúleo e, na verdade, tende a ser muito mais simples do que parece. Devemos entender que o objeto principal a ser encontrado quando o objetivo é ganhar pontos com alguém: sua carência. Ora, somos seres individualmente incompletos e em busca incessante por essas completudes.
+Primeiramente, é importante explicar que gerar créditos não é obrigatoriamente um trabalho hercúleo e, na verdade, tende a ser muito mais simples do que parece. Devemos entender o objeto principal a ser encontrado quando o objetivo é ganhar pontos com alguém: sua carência. Ora, somos seres individualmente incompletos e em busca incessante por essas completudes.
 
 ---
 
